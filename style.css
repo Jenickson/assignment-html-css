@@ -1,0 +1,612 @@
+/* My Laptop - 17 inchs */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 30px;
+  background: red;;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px; 
+  font-size: larger;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+li a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+li img {
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+}
+
+
+.container {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(90deg, rgba(247, 247, 8, 0.479), rgba(245, 8, 166, 0.747));
+  height: 93vh;
+}
+
+.col {
+  flex: 1 1 50%; 
+}
+
+.para-text{
+  padding: 50px;
+  margin-left: 70px;
+}
+.para-text h1 {
+  font-size: 48px;
+  margin-bottom: 50px;
+  letter-spacing: 5px;
+}
+.para-text p {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.btn {
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 10px 70px;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 93vh;
+  display: block;
+}
+
+
+.cards {
+  margin-top: 7px;
+}
+
+.row1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(140deg,rgba(247, 247, 8, 0.479),rgb(242 9 223 / 0.66));
+  gap: 20px;
+  padding: 100px;
+  height: 100vh;
+}
+
+.img-left {
+  display: flex;
+  gap: 25px;
+  flex: 1 1 50%;
+  max-width: 50%;
+}
+
+.card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 335px;
+}
+
+.card-left img {
+  width: 400px;
+  height: 100%;
+  /* object-fit: cover; */
+}
+
+.card-right {
+  height: 680px; 
+}
+
+.card-right img {
+  width: 400px;
+  height: 100%;
+}
+
+
+.right{
+  background-color: red;
+  padding: 20px;
+  width: 620px;
+  height: 350px;
+}
+.text-right {
+  flex: 1 1 40%;
+  max-width: 50%;
+  text-align: left;
+}
+
+.text-right h1 {
+  margin-bottom: 40px;
+  font-size: 80px;
+  line-height: 1;
+}
+
+.text-right p {
+  font-size: 14px;
+  font-weight: lighter;
+  margin-bottom: 35px;
+  margin-top: 20px;
+}
+
+#click{
+  font-size: smaller;
+  font-weight: lighter;
+  display: flex;
+  align-items: center;
+}
+#click img{
+  height: 20px;
+  width: 20px;
+  margin-left: 10px;
+}
+
+/* ................................................................................... */
+
+/* ==================== MOBILE (max 375px) ==================== */
+@media (max-width: 375px) {
+  /* Navbar */
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  /* Hero section */
+  .row {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .para-text {
+    padding: 15px;
+    margin: 0;
+  }
+
+  .para-text h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .para-text p {
+    font-size: 15px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  /* Cards section */
+  .row1 {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    height: auto;
+  }
+
+  .img-left {
+    flex-direction: column;
+    max-width: 100%;
+    gap: 15px;
+  }
+
+  .card-left {
+    flex-direction: row;
+    gap: 10px;
+    height: 250px;
+  }
+
+  .card-left img {
+    width: 48%;
+    height: 250px;
+  }
+  .card-right {
+    height: 350px;
+  }
+  .card-right img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .right {
+    width: 200px;
+    height: 220px;
+    padding: 10px;
+    margin-top: 15px;
+    margin-left: -30px;
+  }
+
+  .text-right h1 {
+    margin-top: -20px;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+  #click{
+    margin-top: -20px;
+  }
+}
+
+/* ==================== MOBILE (max 425px) ==================== */
+@media (min-width: 375px) and (max-width: 425px) {
+  /* Navbar */
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  /* Hero section */
+  .row {
+    flex-direction: column;
+    height: auto;
+    /* padding: 20px; */
+    text-align: center;
+  }
+
+  .para-text {
+    padding: 15px;
+    margin: 0;
+  }
+
+  .para-text h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .para-text p {
+    font-size: 15px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  /* Cards section */
+  .row1 {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    height: auto;
+  }
+
+  .img-left {
+    flex-direction: column;
+    max-width: 100%;
+    gap: 15px;
+  }
+
+  .card-left {
+    flex-direction: row;
+    gap: 10px;
+    height: 250px;
+    width: 340px;
+  }
+
+  .card-left img {
+    width: 100%;
+    height: 250px;
+  }
+  .card-right {
+    width: 343px;
+    height: 350px;
+  }
+  .card-right img {
+    width: 100%;
+    height: 100%;
+  }
+  .right {
+    width: 250px;
+    height: 190px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: -35px;
+  }
+
+  .text-right h1 {
+    margin-top: -20px;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+  #click{
+    margin-top: -20px;
+  }
+}
+
+/* ................................................................................... */
+
+/* ==================== TABLET (max 768px) ==================== */
+
+@media (min-width: 426px) and (max-width: 768px) {
+  /* Navbar */
+  .nav {
+    flex-direction: row;
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  /* Hero section */
+  .row {
+    flex-direction: row;
+    height: auto;
+  }
+
+  .para-text {
+    padding: 19px;
+    margin: 0;
+  }
+
+  .para-text h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+
+  .para-text p {
+    font-size: 15px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: 50vh;
+  }
+
+  /* Cards section */
+  .row1 {
+    flex-direction: row;
+    padding: 20px;
+    gap: 20px;
+    height: auto;
+  }
+
+  .img-left {
+    flex-direction: row;
+    /* max-width: 100%; */
+    gap: 15px;
+  }
+
+  .card-left {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card-left img {
+    width: 200px;
+    height: 230px;
+  }
+  .card-right {
+    height: 470px;
+  }
+  .card-right img {
+    width: 200px;
+    height: 100%;
+  }
+  .text-right{
+    margin-top: 80px;
+  }
+  .right {
+    width: 300px;
+    height: 230px;
+    padding: 20px;
+    margin-top: -65px;
+    margin-left: 50px;
+    /* text-align: center; */
+  }
+  .text-right p {
+    margin-top: 10px;
+  }
+  .text-right h1 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin-top: -10px;
+    margin-bottom: 35px;
+  }
+}
+
+/* ................................................................................... */
+
+
+/* ==================== Laptop (max 1024px) ==================== */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Navbar */
+  .nav {
+    flex-direction: row;
+    gap: 25px;
+    font-size: 16px;
+  }
+
+  /* Hero section */
+  .row {
+    flex-direction: row;
+    height: 65vh;
+  }
+
+  .para-text {
+    padding: 19px;
+    margin: 0;
+  }
+
+  .para-text h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+  }
+
+  .para-text p {
+    font-size: 17px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: 65vh;
+  }
+
+  /* Cards section */
+  .row1 {
+    flex-direction: row;
+    padding: 40px;
+    gap: 20px;
+    height: 70vh;
+  }
+
+  .img-left {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .card-left {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card-left img {
+    width: 220px;
+    height: 230px;
+  }
+  .card-right {
+    height: 470px;
+  }
+  .card-right img {
+    width: 220px;
+    height: 100%;
+  }
+  .text-right{
+    margin-top: 80px;
+  }
+  .right {
+    width: 400px;
+    height: 250px;
+    padding: 20px;
+    margin-top: -65px;
+    margin-left: 20px;
+    /* text-align: center; */
+  }
+  .text-right p {
+    margin-top: 6px;
+  }
+  .text-right h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin-top: -10px;
+    margin-bottom: 40px;
+  }
+}
+
+/* ................................................................................... */
+
+
+/* ==================== Laptop (max 1440px) ==================== */
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  /* Navbar */
+  .nav {
+    flex-direction: row;
+    gap: 75px;
+    font-size: 16px;
+  }
+
+  /* Hero section */
+  .row {
+    flex-direction: row;
+    height: 75vh;
+  }
+
+  .para-text {
+    padding: 19px;
+    margin: 0;
+  }
+
+  .para-text h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+  }
+
+  .para-text p {
+    font-size: 20px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: 75vh;
+  }
+
+  /* Cards section */
+  .row1 {
+    flex-direction: row;
+    padding: 40px;
+    gap: 20px;
+    height: 85vh;
+  }
+
+  .img-left {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .card-left {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card-left img {
+    width: 320px;
+    height: 300px;
+  }
+  .card-right {
+    height: 610px;
+  }
+  .card-right img {
+    width: 320px;
+    height: 100%;
+  }
+  .right {
+    width: 500px;
+    height: 300px;
+    padding: 35px;
+    margin-top: -65px;
+    margin-left: 10px;
+    /* text-align: center; */
+  }
+  .text-right p {
+    margin-top: 5px;
+  }
+  .text-right h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-top: -10px;
+    margin-bottom: 40px;
+  }
+}
